@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Blog</h1>
+  </header>
+
+  <section class="controls">
+    <div class="categories">
+      <button onclick="filterPosts('All')">All</button>
+      <button onclick="filterPosts('Tech')">Tech</button>
+      <button onclick="filterPosts('Travel')">Travel</button>
+      <button onclick="filterPosts('Food')">Food</button>
+    </div>
+    <input type="text" id="searchInput" placeholder="Search posts..." onkeyup="searchPosts()">
+  </section>
+
+  <main id="postsContainer" class="grid"></main>
+
+  <div id="pagination" class="pagination"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
